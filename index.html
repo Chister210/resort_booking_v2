@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahandi sa Baybayon Resort - Home</title>
+    <link rel="stylesheet" href="assets/css/index.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body class="bg-gradient-to-br from-orange-50 via-white to-orange-50">
+    
+    <!-- Hero Section with Background Slider -->
+    <section class="relative overflow-hidden min-h-screen">
+        <!-- Background Images Slider -->
+        <div class="absolute inset-0 z-0">
+            <div class="hero-slider">
+                <div class="slide active">
+                    <div class="w-full h-full bg-gradient-to-r from-orange-600 via-orange-700 to-orange-800 relative">
+                        <img src="images/1.jpg" alt="Resort View 1" class="w-full h-full object-cover opacity-30">
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="w-full h-full bg-gradient-to-r from-orange-600 via-orange-700 to-orange-800 relative">
+                        <img src="images/2.jpg" alt="Resort View 2" class="w-full h-full object-cover opacity-30">
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="w-full h-full bg-gradient-to-r from-orange-600 via-orange-700 to-orange-800 relative">
+                        <img src="images/3.jpg" alt="Resort View 3" class="w-full h-full object-cover opacity-30">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black bg-opacity-40 z-10"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-20 max-w-6xl mx-auto px-4 py-20 lg:py-32 text-center min-h-screen flex items-center justify-center">
+            <div class="w-full">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight animate-fade-in">
+                    Welcome to <span class="text-yellow-300 animate-pulse">Bahandi sa Baybayon Resort</span>
+                </h1>
+                <p class="text-lg md:text-xl mb-8 text-orange-100 max-w-2xl mx-auto leading-relaxed animate-fade-in">
+                    Experience world-class surfing and luxury accommodation in the heart of Davao Oriental. Book your ultimate surf adventure today!
+                </p>
+
+                <!-- Quick Search Box -->
+                <div class="bg-white rounded-lg shadow-2xl p-6 max-w-4xl mx-auto">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Find Your Perfect Room</h3>
+                    <form class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Check-in</label>
+                            <input type="date" class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Check-out</label>
+                            <input type="date" class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Guests</label>
+                            <select class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500">
+                                <option>1 Guest</option>
+                                <option>2 Guests</option>
+                                <option>3 Guests</option>
+                                <option>4 Guests</option>
+                            </select>
+                        </div>
+                        <div class="flex items-end">
+                            <button type="submit" class="w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700 transition-colors duration-200 font-medium">
+                                Search Rooms
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Rooms Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Rooms</h2>
+                <p class="text-gray-600 text-lg">Choose from our selection of comfortable accommodations</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Room Card 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="relative">
+                        <img src="images/standardroom1.jpg" alt="Surf Shack Standard" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-medium">Available</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Surf Shack Standard</h3>
+                        <p class="text-gray-600 text-sm mb-4">Comfortable room with essential amenities</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-orange-600">$4,500</span>
+                            <span class="text-gray-600 text-sm">/night</span>
+                        </div>
+                        <button class="mt-4 w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700 transition-colors">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Room Card 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="relative">
+                        <img src="images/deluxeroom1.jpg" alt="Ocean View Deluxe" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-medium">Available</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Ocean View Deluxe</h3>
+                        <p class="text-gray-600 text-sm mb-4">Spacious room with stunning ocean views</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-orange-600">$6,500</span>
+                            <span class="text-gray-600 text-sm">/night</span>
+                        </div>
+                        <button class="mt-4 w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700 transition-colors">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Room Card 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="relative">
+                        <img src="images/familysuite1.jpg" alt="Family Surf Suite" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-medium">Available</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Family Surf Suite</h3>
+                        <p class="text-gray-600 text-sm mb-4">Perfect for families, up to 6 guests</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-orange-600">$8,500</span>
+                            <span class="text-gray-600 text-sm">/night</span>
+                        </div>
+                        <button class="mt-4 w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700 transition-colors">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Room Card 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="relative">
+                        <img src="images/familysuite2.jpeg" alt="VIP Surf Villa" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-medium">Available</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">VIP Surf Villa</h3>
+                        <p class="text-gray-600 text-sm mb-4">Luxury villa with premium amenities</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-orange-600">$12,000</span>
+                            <span class="text-gray-600 text-sm">/night</span>
+                        </div>
+                        <button class="mt-4 w-full bg-orange-600 text-white py-2 rounded-md hover:bg-orange-700 transition-colors">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="py-16 bg-gradient-to-br from-orange-50 to-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Resort Amenities</h2>
+                <p class="text-gray-600 text-lg">Everything you need for the perfect vacation</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div class="text-center">
+                    <div class="bg-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-3 shadow-md">
+                        <span class="text-3xl">🏊</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-800">Swimming Pool</h3>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-3 shadow-md">
+                        <span class="text-3xl">🍽️</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-800">Restaurant</h3>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-3 shadow-md">
+                        <span class="text-3xl">🏄</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-800">Surfing</h3>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-3 shadow-md">
+                        <span class="text-3xl">📶</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-800">Free WiFi</h3>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-3 shadow-md">
+                        <span class="text-3xl">🧘</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-800">Yoga Classes</h3>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-3 shadow-md">
+                        <span class="text-3xl">💆</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-800">Massage Spa</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="mb-2">&copy; 2025 Bahandi sa Baybayon Resort. All rights reserved.</p>
+            <p class="text-gray-400">Dahican Beach, Caraga, Davao Oriental, Philippines</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/index.js"></script>
+</body>
+</html>

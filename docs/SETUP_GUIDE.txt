@@ -1,0 +1,144 @@
+================================================================================
+    BAHANDI SA BAYBAYON RESORT - SETUP GUIDE
+    Step-by-Step Installation Instructions
+================================================================================
+
+REQUIREMENTS:
+- XAMPP (Apache + MySQL + PHP)
+- Web Browser (Chrome, Firefox, Edge)
+
+================================================================================
+STEP 1: INSTALL XAMPP
+================================================================================
+
+1. Download XAMPP from: https://www.apachefriends.org/download.html
+2. Run the installer and follow the prompts
+3. Install to default location: C:\xampp
+4. After installation, open XAMPP Control Panel
+
+================================================================================
+STEP 2: START APACHE AND MYSQL
+================================================================================
+
+1. Open XAMPP Control Panel (search "XAMPP" in Windows Start menu)
+2. Click "Start" button next to "Apache"
+3. Click "Start" button next to "MySQL"
+4. Both should turn GREEN when running successfully
+
+================================================================================
+STEP 3: COPY PROJECT FILES
+================================================================================
+
+1. Copy the entire "resort_booking_v2" folder
+2. Paste it into: C:\xampp\htdocs\
+3. Final path should be: C:\xampp\htdocs\resort_booking_v2\
+
+================================================================================
+STEP 4: CREATE THE DATABASE
+================================================================================
+
+1. Open your web browser
+2. Go to: http://localhost/phpmyadmin
+3. Click "New" on the left sidebar
+4. Enter database name: resort_booking
+5. Click "Create" button
+
+================================================================================
+STEP 5: IMPORT DATABASE TABLES
+================================================================================
+
+1. In phpMyAdmin, click on "resort_booking" database (left sidebar)
+2. Click "Import" tab at the top
+3. Click "Choose File" button
+4. Navigate to: C:\xampp\htdocs\resort_booking_v2\database.sql
+5. Select the file and click "Open"
+6. Scroll down and click "Import" button
+7. Wait for "Import has been successfully finished" message
+
+================================================================================
+STEP 6: VERIFY DATABASE CONNECTION
+================================================================================
+
+1. Open the file: C:\xampp\htdocs\resort_booking_v2\config.php
+2. Check these settings match your setup:
+   
+   $db_host = 'localhost';
+   $db_user = 'root';
+   $db_pass = '';           (empty by default in XAMPP)
+   $db_name = 'resort_booking';
+
+================================================================================
+STEP 7: ACCESS THE WEBSITE
+================================================================================
+
+Open your browser and go to:
+
+MAIN WEBSITE:
+http://localhost/resort_booking_v2/
+
+ADMIN PANEL:
+http://localhost/resort_booking_v2/admin/admin-login.php
+
+================================================================================
+DEFAULT ADMIN LOGIN CREDENTIALS
+================================================================================
+
+Username: admin
+Password: admin123
+
+(Change this after first login for security!)
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+PROBLEM: "Apache won't start"
+SOLUTION: 
+- Check if port 80 is in use (Skype, IIS, other web servers)
+- In XAMPP, click Config > Apache (httpd.conf)
+- Change "Listen 80" to "Listen 8080"
+- Access site using: http://localhost:8080/resort_booking_v2/
+
+PROBLEM: "Cannot connect to database"
+SOLUTION:
+- Make sure MySQL is running (green) in XAMPP
+- Verify database name is "resort_booking"
+- Check config.php has correct credentials
+
+PROBLEM: "404 Page Not Found"
+SOLUTION:
+- Verify folder is in C:\xampp\htdocs\resort_booking_v2\
+- Check folder name spelling (case-sensitive on some systems)
+
+PROBLEM: "Access denied" or blank page
+SOLUTION:
+- Check PHP is working: http://localhost/dashboard/
+- Look for errors in: C:\xampp\apache\logs\error.log
+
+================================================================================
+ACCESSING FROM OTHER DEVICES (SAME NETWORK)
+================================================================================
+
+1. Find your computer's IP address:
+   - Open Command Prompt
+   - Type: ipconfig
+   - Look for "IPv4 Address" (example: 192.168.1.28)
+
+2. Allow Apache through Windows Firewall:
+   - Open Windows Defender Firewall
+   - Click "Allow an app through firewall"
+   - Add C:\xampp\apache\bin\httpd.exe
+   - Check both Private and Public boxes
+
+3. On the other device, open browser and go to:
+   http://YOUR_IP_ADDRESS/resort_booking_v2/
+   
+   Example: http://192.168.1.28/resort_booking_v2/
+
+================================================================================
+SUPPORT
+================================================================================
+
+For additional help, contact the development team.
+
+================================================================================

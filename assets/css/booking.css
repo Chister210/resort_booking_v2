@@ -1,0 +1,78 @@
+/* Booking Page Styles */
+
+/* Room Option Selection */
+.room-option {
+    transition: all 0.3s ease;
+}
+
+.room-option:has(input:checked) {
+    border-color: #ea580c;
+    background-color: #fff7ed;
+}
+
+.room-option:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Input Focus */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #ea580c;
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
+}
+
+/* Sticky Summary Animation */
+.sticky {
+    animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Button Hover Effect */
+button[type="submit"] {
+    transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(234, 88, 12, 0.3);
+}
+
+/* Radio Button Custom Style */
+input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #ea580c;
+}
+
+/* Summary Highlight */
+.text-orange-600 {
+    animation: priceGlow 2s ease-in-out infinite;
+}
+
+@keyframes priceGlow {
+    0%, 100% {
+        text-shadow: 0 0 5px rgba(234, 88, 12, 0.3);
+    }
+    50% {
+        text-shadow: 0 0 10px rgba(234, 88, 12, 0.5);
+    }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .sticky {
+        position: relative !important;
+    }
+}
